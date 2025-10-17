@@ -1,0 +1,56 @@
+body{
+font-family: 'arial;
+font-size:  12px;
+
+}
+h1{
+    text-align: center ;
+    background-color: pink;
+}
+img{
+    width: 20%;
+    height: 15%;
+}
+h2{
+    text-align: center;
+    font-weight: bold;
+}
+p{
+    padding-left: 20px;
+}
+.ajustes{ 
+    padding-left: 20px;
+}
+footer{
+    text-align: center;
+}
+ul{
+    list-style: none;
+}
+table{
+    border-collapse: collapse;
+    padding: 10px;
+    width: 50%;
+    height: 20%;
+}
+.tabla{
+    padding: 20px;
+}
+.titulo{ 
+    cursor: pointer;
+background-color: antiquewhite;
+color: darkgrey;
+margin: 10px;
+border-radius: 5px;
+}
+
+.contenido{
+    display: none;
+    border:  1px solid;
+border-radius:  5px;
+}
+.contenedor ul{
+    list-style: none;
+}
+
+
